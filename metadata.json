@@ -1,0 +1,6 @@
+{
+  "name": "TPHCM Định Hình Siêu Đô Thị Tương Lai",
+  "description": "E-magazine chuyên đề: TPHCM định hình siêu đô thị tương lai - Ký ức di sản đối thoại cùng tầm nhìn toàn cầu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

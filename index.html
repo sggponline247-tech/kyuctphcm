@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TPHCM Định Hình Siêu Đô Thị Tương Lai: Ký Ức Di Sản Đối Thoại Cùng Tầm Nhìn Toàn Cầu</title>
+  <meta name="description" content="E-magazine chuyên đề: TPHCM định hình siêu đô thị tương lai - Ký ức di sản đối thoại cùng tầm nhìn toàn cầu." />
+  <meta property="og:title" content="TPHCM Định Hình Siêu Đô Thị Tương Lai" />
+  <meta property="og:description" content="E-magazine chuyên đề: TPHCM định hình siêu đô thị tương lai - Ký ức di sản đối thoại cùng tầm nhìn toàn cầu." />
+  <meta property="og:type" content="article" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Google Fonts: Lora (Editorial Serif) & Plus Jakarta Sans (Clean Modern Sans) - Full Vietnamese support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            saigon: {
+              teal: '#0B7478',
+              tealDark: '#075659',
+              tealSoft: '#EDF5F5',
+              crimson: '#D62839',
+              crimsonDark: '#B01E2D',
+              gold: '#DFC14B',
+              goldText: '#8C7014',
+              goldSoft: '#FBF7E6',
+              olive: '#8E9B5D',
+              oliveDark: '#5A6633',
+              oliveSoft: '#F3F5EB',
+              paper: '#F8F7F2',
+              ink: '#182425',
+              muted: '#536566'
+            }
+          },
+          fontFamily: {
+            serif: ['"Lora"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --saigon-teal: #0B7478;
+      --saigon-teal-dark: #075659;
+      --saigon-crimson: #D62839;
+      --saigon-gold: #DFC14B;
+      --saigon-olive: #8E9B5D;
+      --saigon-paper: #F8F7F2;
+      --saigon-ink: #182425;
+      --prose-size: 1.25rem;
+      --prose-leading: 1.88;
+    }
+
+    html {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      color: var(--saigon-ink);
+      background-color: #FFFFFF;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    /* Reading Progress Bar (Compositor-only transform) */
+    #reading-progress {
+      transform-origin: left center;
+      transform: scaleX(0);
+      background: linear-gradient(90deg, var(--saigon-teal) 0%, var(--saigon-gold) 65%, var(--saigon-crimson) 100%);
+      will-change: transform;
+    }
+
+    /* Editorial Typography & Reading Measure */
+    .editorial-prose p {
+      font-family: 'Lora', Georgia, serif;
+      font-size: var(--prose-size);
+      line-height: var(--prose-leading);
+      color: #1F2D2E;
+      text-align: justify;
+      text-align-last: left;
+      hanging-punctuation: first;
+    }
+
+    .editorial-prose p + p {
+      margin-top: 1.5rem;
+    }
+
+    /* Slender Editorial Drop Cap in Cover Teal (3 lines) */
+    .editorial-prose p.drop-cap-lead::first-letter {
+      font-family: 'Cormorant Garamond', 'Lora', Georgia, serif;
+      font-weight: 300;
+      font-size: 7.95rem;
+      line-height: 0.75;
+      float: left;
+      margin-top: 0.28rem;
+      margin-right: 0.8rem;
+      margin-bottom: 0.06rem;
+      color: var(--saigon-teal);
+    }
+
+    .text-balance {
+      text-wrap: balance;
+    }
+
+    /* Transparent PNG stit title graphics */
+    .stit-graphic {
+      user-select: none;
+    }
+
+    /* Nav active link underline */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 2px;
+      background-color: var(--saigon-teal);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+    .nav-link.is-active {
+      color: var(--saigon-teal);
+      font-weight: 600;
+    }
+
+    /* Curated Architectural Photo Slot Canvas */
+    .photo-slot {
+      position: relative;
+      overflow: hidden;
+      background-color: #EFF5F5;
+      border: 1px solid rgba(11, 116, 120, 0.16);
+      transition: border-color 180ms cubic-bezier(0.16, 1, 0.3, 1), transform 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .photo-slot:hover {
+      border-color: rgba(11, 116, 120, 0.45);
+    }
+    .photo-slot.drag-over {
+      border-color: var(--saigon-crimson);
+      box-shadow: 0 0 0 3px rgba(214, 40, 57, 0.15);
+    }
+
+    /* Architectural Blueprint Grid Pattern inside placeholder slots */
+    .slot-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(11, 116, 120, 0.055) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(11, 116, 120, 0.055) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+
+    .slot-theme-teal {
+      background: linear-gradient(135deg, #E8F3F3 0%, #F7FAF9 55%, #FBF7E6 100%);
+    }
+    .slot-theme-gold {
+      background: linear-gradient(135deg, #FBF6E2 0%, #FAF9F4 55%, #EDF5F5 100%);
+    }
+    .slot-theme-olive {
+      background: linear-gradient(135deg, #F1F4E8 0%, #FAF9F4 55%, #EBF4F4 100%);
+    }
+    .slot-theme-crimson {
+      background: linear-gradient(135deg, #FCEEEF 0%, #FAF8F4 52%, #EBF4F4 100%);
+    }
+
+    /* Slot Hover Action Overlay */
+    .slot-overlay {
+      opacity: 0;
+      transition: opacity 180ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .photo-slot:hover .slot-overlay,
+    .photo-slot:focus-within .slot-overlay {
+      opacity: 1;
+    }
+
+    /* Subtle Scroll Reveal (compositor-only, respects reduced motion) */
+    .reveal-item {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .js-ready .reveal-item.is-hidden-initial {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    /* Single-Row Continuous Horizontal Filmstrip */
+    @keyframes filmstrip-scroll {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+    .filmstrip-track {
+      display: flex;
+      width: max-content;
+      will-change: transform;
+      animation: filmstrip-scroll 34s linear infinite;
+    }
+    .filmstrip-viewport:hover .filmstrip-track,
+    .filmstrip-viewport:focus-within .filmstrip-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js-ready .reveal-item.is-hidden-initial {
+        opacity: 1;
+        transform: none;
+      }
+      .reveal-item,
+      .nav-link::after,
+      .photo-slot {
+        transition: none !important;
+      }
+      .filmstrip-track {
+        animation: none !important;
+      }
+      .filmstrip-viewport {
+        overflow-x: auto;
+      }
+    }
+
+    /* Subtle Focus Rings */
+    button:focus-visible,
+    a:focus-visible,
+    [tabindex]:focus-visible {
+      outline: 2px solid var(--saigon-teal);
+      outline-offset: 2px;
+    }
+
+    /* Tabular numerals */
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Extra +5deg slant for all italic text (per-word preserves line wrap & straight edges) */
+    .italic-extra-word {
+      display: inline-block;
+      transform: skewX(-5deg);
+      transform-origin: center 65%;
+    }
+    em.italic {
+      padding-right: 0.08em;
+    }
+  </style>
+</head>
+<body class="bg-white text-saigon-ink selection:bg-saigon-teal/15 selection:text-saigon-tealDark">
+
+  <!-- Reading Progress Rail -->
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-50 pointer-events-none bg-black/5" aria-hidden="true">
+    <div id="reading-progress" class="h-full w-full"></div>
+  </div>
+
+
+  <main id="noi-dung">
+    <!-- ===================================================================== -->
+    <!-- BÌA E-MAGAZINE (COVER HERO)                                           -->
+    <!-- ===================================================================== -->
+    <section id="bia" class="relative w-full">
+      <!-- Full-bleed responsive cover preserving full typography & framing -->
+      <div class="w-full relative">
+        <img
+          src="/assets/aistudio/TPHCM-dinh_hinh_sieu_do_thi-bia_f76c412d_f76c412d.jpg"
+          alt='Triển khai quy hoạch TPHCM: Ký ức di sản "đối thoại" cùng tầm nhìn toàn cầu'
+          referrerpolicy="no-referrer"
+          fetchpriority="high"
+          decoding="async"
+          class="w-full h-auto block"
+        />
+      </div>
+
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- DẪN NHẬP (OPENING SAPO & LEAD SPREAD)                                 -->
+    <!-- ===================================================================== -->
+    <section id="dan-nhap" class="bg-white pt-14 sm:pt-20 pb-16 sm:pb-24">
+      <div class="max-w-[820px] mx-auto px-5 sm:px-8">
+        <!-- Sapo Text (100% Original Text Preserved) -->
+        <div class="editorial-prose max-w-[680px] mx-auto reveal-item">
+          <!-- Tác giả bài viết -->
+          <div class="flex items-center justify-center gap-2.5 mb-7 text-saigon-tealDark">
+            <svg class="w-5 h-5 text-saigon-teal shrink-0" viewBox="0 0 64 56" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- Ngón trỏ bên trái thân bút -->
+              <path d="M28.2 11.2 C24.2 8.2 19.2 9.4 16.4 13.6 L2.2 35.4 C0 38.8 1.4 42.4 5.2 42.7 C6.9 42.8 7.8 41.8 8.7 40.4 L28.2 11.2 Z"/>
+              <!-- Thân bút nghiêng & đầu ngòi -->
+              <path d="M37 2 L42.3 5.7 L20.8 36.8 C15.8 37 12.1 40.2 12.4 44.5 C12.5 46 13.1 47.2 13.8 48.1 L12.4 49.8 L3.8 54.4 L6.2 45.2 Z"/>
+              <!-- Bàn tay và ngón cái cầm bút -->
+              <path d="M36.8 16.5 L56 28.4 C58.8 30 61.5 30.8 64 31 L64 47.2 L19.6 47.6 C14.3 47.6 14.3 39.2 19.6 39.2 L26.8 39.2 C31.8 39.2 34.9 35.8 33.4 31.4 C32.7 29.2 31.4 27.4 30.2 26 Z"/>
+            </svg>
+            <span class="font-serif italic text-base sm:text-[1.08rem] font-medium tracking-wide text-saigon-tealDark">TS Nguyễn Thị Hậu</span>
+          </div>
+
+          <p class="drop-cap-lead">
+            Trong lịch sử phát triển của các đại đô thị trên thế giới, luôn tồn tại một cuộc giằng co âm thầm nhưng quyết liệt giữa hai cực: bảo tồn di sản hay bỏ cái cũ để kiến tạo cái mới. Nhiều thành phố lớn tại châu Á trong quá trình hiện đại hóa đã chọn cách "thay cũ bằng mới", để rồi hối tiếc vì đã đánh mất căn tính bản địa và tự biến mình thành những khối bê tông kính đồng nhất, na ná nhau. Với TPHCM đang đứng trước vận hội lớn để vươn mình thành một trung tâm tài chính - dịch vụ quốc tế tầm cỡ khu vực. Chìa khóa cho bài toán ấy nằm ở cấu trúc không gian đa tâm kết nối: lấy dòng sông Sài Gòn làm trục cảnh quan trung tâm, tạo nên sự đối thoại đầy sống động giữa di sản đô thị lịch sử hiện hữu ở bờ Tây với không gian hiện đại, năng động của Thủ Thiêm ở bờ Đông.
+          </p>
+        </div>
+      </div>
+
+      <!-- ẢNH MỞ ĐẦU (HOÀNG TRIỀU) -->
+      <figure class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 mt-14 sm:mt-16 reveal-item">
+        <!-- Ảnh chính toàn cảnh sông Sài Gòn & cầu Ba Son -->
+        <div class="overflow-hidden rounded-2xl">
+          <img
+            src="/assets/aistudio/TPHCM_8_2026._A_nh_HOA_NG_TRIE__U_2_b22b4745_b22b4745.jpg"
+            alt="Toàn cảnh sông Sài Gòn, cầu Ba Son và đường chân trời trung tâm TPHCM"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full aspect-[16/9] object-cover block"
+          />
+        </div>
+
+        <figcaption class="mt-3 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+          Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Graceful Sweeping River Transition Divider -->
+    <div class="w-full overflow-hidden leading-none bg-white" aria-hidden="true">
+      <svg class="w-full h-10 sm:h-14 block" viewBox="0 0 1440 72" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 44C320 8 680 68 1060 30C1220 14 1345 18 1440 30V72H0V44Z" fill="#F8F7F2"/>
+        <path d="M0 44C320 8 680 68 1060 30C1220 14 1345 18 1440 30" stroke="#DFC14B" stroke-width="2" stroke-opacity="0.7"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CHƯƠNG I: ĐỊNH VỊ THƯƠNG HIỆU (STIT 1)                                -->
+    <!-- ===================================================================== -->
+    <section id="do-thi-di-san" class="bg-saigon-paper py-16 sm:py-24">
+      <div class="max-w-[900px] mx-auto px-5 sm:px-8">
+        <!-- Chapter Index + Stit 1 Artwork -->
+        <div class="text-center mb-12 sm:mb-14 reveal-item">
+          <h2 class="sr-only">Sức mạnh mềm của một "Đô thị Di sản Sáng tạo"</h2>
+          <img
+            src="/assets/aistudio/TPHCM-dinh_hinh_sieu_do_thi-stit-1_d5fafa3c_d5fafa3c.png"
+            alt='Sức mạnh mềm của một "Đô thị Di sản Sáng tạo"'
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="stit-graphic w-full max-w-[660px] mx-auto h-auto block"
+          />
+        </div>
+
+        <!-- Paragraph 1 -->
+        <div class="editorial-prose max-w-[680px] mx-auto reveal-item">
+          <p>
+            Một trung tâm tài chính quốc tế đích thực không chỉ được đo đếm bằng quy mô vốn hóa thị trường, mật độ các định chế ngân hàng hay chiều cao của những tháp văn phòng hạng A. Trong kỷ nguyên cạnh tranh toàn cầu để thu hút dòng vốn xanh và nhân lực tinh hoa, sức hấp dẫn văn hóa (soft power) và chất lượng môi trường sống nhân văn mới là yếu tố giữ chân các nhà đầu tư và chuyên gia quốc tế ở lại lâu dài.
+          </p>
+        </div>
+      </div>
+
+      <!-- ẢNH FULL TRÀN LỀ: CẦU ĐI BỘ BẮC QUA SÔNG SÀI GÒN (HOÀNG HÙNG) -->
+      <figure class="w-full my-14 sm:my-16 reveal-item">
+        <div class="w-full overflow-hidden">
+          <img
+            src="/assets/aistudio/anh_Hoang_Hung_c3a62985_c3a62985.jpg"
+            alt="Cầu đi bộ bắc qua sông Sài Gòn - Điểm nhấn kiến trúc mới của TPHCM"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-auto block"
+          />
+        </div>
+        <figcaption class="max-w-[1200px] mx-auto mt-3 px-5 sm:px-8 text-center text-xs sm:text-sm font-serif italic text-saigon-muted">
+          Cầu đi bộ bắc qua sông Sài Gòn - Điểm nhấn kiến trúc mới của TPHCM. Ảnh: HOÀNG HÙNG
+        </figcaption>
+      </figure>
+
+      <!-- Paragraph 2 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Nếu phát triển theo cấu trúc "song sinh đối thoại" qua hai bờ sông Sài Gòn, TPHCM sẽ sở hữu một lợi thế cạnh tranh hiếm có mà không nhiều đô thị trong khu vực có được. Ở bờ Tây, lõi Sài Gòn - Gia Định trước đây mang trong mình chiều sâu của ký ức với mạng lưới kiến trúc Đông Dương tinh tế, những di sản công nghiệp cảng biển gắn liền với lịch sử mở cõi như Ba Son, Cảng Nhà Rồng – Khánh Hội cùng nếp sống đô thị hào sảng, cởi mở. Đối diện bên kia mặt nước, bờ Đông Thủ Thiêm đại diện cho tầm nhìn tương lai với hạ tầng thông minh, không gian tài chính chuẩn mực toàn cầu và ngôn ngữ kiến trúc đương đại. Sự giao thoa qua mặt nước sông Sài Gòn sẽ kiến tạo nên một đường chân trời giàu tính tự sự: nơi một chuyên gia tài chính vừa rời phòng họp quốc tế tại Thủ Thiêm chỉ mất vài phút bước qua bên kia cầu hoặc bước xuống những chuyến buýt sông để đắm mình trong không gian ẩm thực, nghệ thuật và hơi thở di sản sống động tại lõi trung tâm cũ.
+        </p>
+      </div>
+
+      <!-- Editorial Pull Quote 1 (Short centered top/bottom hairlines, no quote mark) -->
+      <aside class="max-w-[820px] mx-auto px-5 sm:px-8 my-14 sm:my-16 reveal-item">
+        <div class="text-center relative">
+          <div class="w-24 sm:w-32 h-px mx-auto bg-saigon-teal/40 mb-7" aria-hidden="true"></div>
+          <blockquote class="font-serif italic text-xl sm:text-2xl lg:text-[1.65rem] leading-[1.55] text-saigon-tealDark text-balance">
+            Sự giao thoa qua mặt nước sông Sài Gòn sẽ kiến tạo nên một đường chân trời giàu tính tự sự: nơi một chuyên gia tài chính vừa rời phòng họp quốc tế tại Thủ Thiêm chỉ mất vài phút bước qua bên kia cầu hoặc bước xuống những chuyến buýt sông để đắm mình trong không gian ẩm thực, nghệ thuật và hơi thở di sản sống động tại lõi trung tâm cũ.
+          </blockquote>
+          <div class="w-24 sm:w-32 h-px mx-auto bg-saigon-teal/40 mt-7" aria-hidden="true"></div>
+        </div>
+      </aside>
+
+      <!-- Paragraphs 3 & 4 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Hơn thế nữa, bức tranh bản sắc của siêu đô thị TPHCM không chỉ gói gọn trong lõi hành chính – thương mại của Thành phố này (khu vực Quận 1, Quận 3 cũ), mà còn được bồi đắp mạnh mẽ bởi cực di sản Chợ Lớn (khu vực Quận 5, Quận 6 cũ) kết nối xuyên suốt qua trục kênh Tàu Hủ – Bến Nghé. Nếu khu vực phường Sài Gòn là không gian của dịch vụ cao cấp, nghệ thuật đương đại và dấu ấn giao lưu văn hóa phương Tây, thì khu vực phường Chợ Lớn chính là một "bảo tàng sống" về sự giao thoa Việt – Hoa với mạng lưới kinh doanh truyền thống sầm uất, những hội quán cổ kính, các tuyến phố chuyên doanh và nền văn hóa ẩm thực đặc sắc. Sự tồn tại song hành của hai cực di sản này là minh chứng sống động nhất cho tinh thần dung hợp, đa văn hóa và khả năng thích ứng linh hoạt, những phẩm chất cốt lõi làm nên sức sống bền bỉ của Thành phố suốt ba thế kỷ qua.
+        </p>
+      </div>
+
+      <!-- CỤM 4 ẢNH: HOẠT ĐỘNG DI SẢN SÁNG TẠO TẠI BẢO TÀNG TPHCM (HOÀNG TRIỀU) -->
+      <div class="w-full px-3 sm:px-5 lg:px-6 my-14 sm:my-16 space-y-6 sm:space-y-8 reveal-item">
+        <!-- Hàng 1 (Full ngang - 2 ảnh song song) -->
+        <figure>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ba_o_ta_ng_TPHCM_hu_o__ng_u__ng_Nga_y_Di_sa_n_va_n_ho_a_Vie__t_Nam__23-11__va__Nga_y_Va_n_ho_a_Vie__t_Nam__24-11_._A_nh_HOA_NG_TRIE__U_e9f1f69d_e9f1f69d.JPG"
+                alt="Bảo tàng TPHCM hưởng ứng Ngày Di sản văn hóa Việt Nam (23-11) và Ngày Văn hóa Việt Nam (24-11)"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Tra_i_nghie__m_la_m_ba_nh_ta_i_Ba_o_ta_ng_TPHCM._A_nh_HOA_NG_TRIE__U_cbfa6cb1_cbfa6cb1.JPG"
+                alt="Trải nghiệm làm bánh tại Bảo tàng TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+          </div>
+          <figcaption class="mt-2.5 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+            Trải nghiệm làm bánh tại Bảo tàng TPHCM hưởng ứng Ngày Di sản văn hóa Việt Nam (23-11) và Ngày Văn hóa Việt Nam (24-11). Ảnh: HOÀNG TRIỀU
+          </figcaption>
+        </figure>
+
+        <!-- Hàng 2 (Full ngang - 2 ảnh song song) -->
+        <figure>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ba_n_tre__ti_m_hie__u_ca_c_hoa_t__o__ng_va_n_ho_a_truye__n_tho__ng_ta_i_Ba_o_ta_ng_TPHCM._A_nh_HOA_NG_TRIE__U_8_7f2acdac_7f2acdac.jpg"
+                alt="Bạn trẻ tìm hiểu các hoạt động văn hóa truyền thống tại Bảo tàng TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ba_n_tre__ti_m_hie__u_ca_c_hoa_t__o__ng_va_n_ho_a_truye__n_tho__ng_ta_i_Ba_o_ta_ng_TPHCM._A_nh_HOA_NG_TRIE__U_a200ffb9_a200ffb9.JPG"
+                alt="Bạn trẻ tìm hiểu các hoạt động văn hóa truyền thống tại Bảo tàng TPHCM vào buổi tối"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+          </div>
+          <figcaption class="mt-2.5 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+            Bạn trẻ tìm hiểu các hoạt động văn hóa truyền thống tại Bảo tàng TPHCM. Ảnh: HOÀNG TRIỀU
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Paragraph 4 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Khi các công trình di sản, cấu trúc ô phố cũ và mặt nước trung tâm được bảo tồn gắn liền với tái thiết đô thị, chúng hoàn toàn không cản trở bước tiến của trung tâm tài chính. Ngược lại, nếu nhìn bằng tư duy kinh tế di sản, những giá trị này trở thành hệ sinh thái dịch vụ – sáng tạo phụ trợ đắt giá, bao gồm khách sạn, không gian sáng tạo, phòng trưng bày nghệ thuật đến ẩm thực cao cấp, trực tiếp gia tăng giá trị bất động sản và sức hút cho toàn khu vực lõi. Từ nền tảng này, TPHCM hoàn toàn có thể định vị thương hiệu trên bản đồ thế giới như một <em class="italic">Đô thị Di sản Sáng tạo</em> nơi nhịp độ tăng trưởng kinh tế hiện đại hòa quyện tự nhiên với sự ấm áp của đời sống bản địa và hệ sinh thái sông nước nhiệt đới.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sweeping Transition Divider back to crisp white -->
+    <div class="w-full overflow-hidden leading-none bg-saigon-paper" aria-hidden="true">
+      <svg class="w-full h-10 sm:h-14 block" viewBox="0 0 1440 72" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 24C340 64 760 4 1140 44C1290 58 1380 48 1440 36V72H0V24Z" fill="#FFFFFF"/>
+        <path d="M0 24C340 64 760 4 1140 44C1290 58 1380 48 1440 36" stroke="#0B7478" stroke-width="2" stroke-opacity="0.45"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CHƯƠNG II: BẢO TỒN ĐỘNG (STIT 2)                                      -->
+    <!-- ===================================================================== -->
+    <section id="bao-ton-dong" class="bg-white py-16 sm:py-24">
+      <div class="max-w-[900px] mx-auto px-5 sm:px-8">
+        <!-- Chapter Index + Stit 2 Artwork -->
+        <div class="text-center mb-12 sm:mb-14 reveal-item">
+          <h2 class="sr-only">Bảo tồn động giữ lấy "hồn cốt"</h2>
+          <img
+            src="/assets/aistudio/TPHCM-dinh_hinh_sieu_do_thi-stit-2_2149c416_2149c416.png"
+            alt='Bảo tồn động giữ lấy "hồn cốt"'
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="stit-graphic w-full max-w-[540px] mx-auto h-auto block"
+          />
+        </div>
+
+        <!-- Paragraph 1 -->
+        <div class="editorial-prose max-w-[680px] mx-auto reveal-item">
+          <p>
+            Để không làm đứt gãy dòng chảy ký ức, công cuộc chỉnh trang đô thị cần chuyển dịch mạnh mẽ sang tư duy "bảo tồn động và thích ứng", đặt con người và cấu trúc không gian làm trung tâm.
+          </p>
+        </div>
+      </div>
+
+      <!-- ẢNH TOÀN CẢNH: LỄ HỘI NGUYÊN TIÊU (HOÀNG TRIỀU) -->
+      <figure class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 my-14 sm:my-16 reveal-item">
+        <div class="overflow-hidden rounded-2xl">
+          <img
+            src="/assets/aistudio/Le___ho__i_Nguye_n_tie_u._A_nh_HOA_NG_TRIE__U_6_6d106d1a_6d106d1a.JPG"
+            alt="Lễ hội Nguyên tiêu rực rỡ sắc màu tại khu vực Chợ Lớn, TPHCM"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-auto block"
+          />
+        </div>
+        <figcaption class="mt-3 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+          Lễ hội Nguyên tiêu. Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+
+      <!-- Paragraph 2 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Trước hết, muốn giữ được "hồn" của di sản, phải giữ được sinh kế và cộng đồng cư dân tại chỗ. Quy hoạch đô thị không nên theo hướng "thương mại hóa cực đoan" là di dời toàn bộ cư dân gốc để biến khu phố cổ thành những sân khấu du lịch thuần túy. Khi người dân bản địa rời đi, tập quán sinh hoạt, bí quyết ẩm thực, nghề thủ công truyền thống và ký ức cộng đồng cũng sẽ tan biến theo. Giải pháp nhân văn và bền vững hơn là nâng cấp hạ tầng kỹ thuật ngay trong lòng di sản: cải tạo hệ thống thoát nước, phòng cháy chữa cháy, vệ sinh môi trường và tổ chức lại không gian buôn bán văn minh để người dân tiếp tục mưu sinh an toàn trên chính nền tảng quê hương mình.
+        </p>
+      </div>
+
+      <!-- ẢNH LỚN: TRẢI NGHIỆM ĐAN LÁ DỪA TẠI BẢO TÀNG TPHCM (HOÀNG TRIỀU) -->
+      <figure class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 my-14 sm:my-16 reveal-item">
+        <div class="overflow-hidden rounded-2xl">
+          <img
+            src="/assets/aistudio/Tra_i_nghie__m__an_la__du__a_ta_i_Ba_o_ta_ng_TPHCM._A_nh_HOA_NG_TRIE__U_5_8cc089ed_8cc089ed.jpg"
+            alt="Trải nghiệm đan lá dừa tại Bảo tàng TPHCM"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-auto block"
+          />
+        </div>
+        <figcaption class="mt-3 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+          Trải nghiệm đan lá dừa tại Bảo tàng TPHCM. Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+
+      <!-- Paragraph 3 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Bên cạnh yếu tố con người, việc bảo tồn phải hướng tới <em class="italic">cấu trúc không gian tổng thể</em> thay vì chỉ giữ lại vài công trình đơn lẻ. Ký ức đô thị Sài Gòn – Chợ Lớn không nằm ở một vài dinh thự hay biệt thự đứng trơ trọi giữa những khối tháp chọc trời, mà nằm ở mạng lưới ô bàn cờ đặc trưng, tỷ lệ chiều cao vừa phải, những khoảng lùi không gian và sự kết nối hữu cơ giữa "trên bến dưới thuyền". Do đó, quy hoạch nên thiết lập các vùng đệm chuyển tiếp nghiêm ngặt xung quanh các cụm di sản; những cao ốc hiện đại cần được lùi sâu hoặc tập trung phát triển ở các cực mới như Thủ Thiêm nhằm nhường lại tỷ lệ không gian gần gũi, nhân văn cho khu vực lõi lịch sử. Đồng thời, cần bảo vệ tuyệt đối các trục tầm nhìn từ các công trình biểu tượng hướng ra sông Sài Gòn và hệ thống kênh rạch như kênh Tàu Hủ – Bến Nghé, bởi chính dòng chảy sông nước này là cội nguồn khai sinh nên hình hài đô thị ban đầu.
+        </p>
+      </div>
+
+      <!-- Editorial Pull Quote 2 (Short centered top/bottom hairlines, no quote mark) -->
+      <aside class="max-w-[820px] mx-auto px-5 sm:px-8 my-14 sm:my-16 reveal-item">
+        <div class="text-center">
+          <div class="w-24 sm:w-32 h-px mx-auto bg-saigon-crimson/40 mb-7" aria-hidden="true"></div>
+          <blockquote class="font-serif italic text-xl sm:text-2xl lg:text-[1.6rem] leading-[1.55] text-saigon-ink text-balance">
+            Ký ức đô thị Sài Gòn – Chợ Lớn không nằm ở một vài dinh thự hay biệt thự đứng trơ trọi giữa những khối tháp chọc trời, mà nằm ở mạng lưới ô bàn cờ đặc trưng, tỷ lệ chiều cao vừa phải, những khoảng lùi không gian và sự kết nối hữu cơ giữa "trên bến dưới thuyền".
+          </blockquote>
+          <div class="w-24 sm:w-32 h-px mx-auto bg-saigon-crimson/40 mt-7" aria-hidden="true"></div>
+        </div>
+      </aside>
+
+      <!-- ẢNH FULL TRÀN LỀ: MÀN TRÌNH DIỄN THỂ THAO MẶT NƯỚC TẠI CÔNG VIÊN BỜ SÔNG SÀI GÒN (HOÀNG TRIỀU) -->
+      <figure class="w-full my-14 sm:my-16 reveal-item">
+        <div class="w-full overflow-hidden">
+          <img
+            src="/assets/aistudio/Ma_n_tri_nh_die__n_the___thao_ma__t_nu_o__c_ta_i_Co_ng_vie_n_Bo___so_ng_Sa_i_Go_n._A_nh_HOA_NG_TRIE__U_3_367a527a_367a527a.jpg"
+            alt="Màn trình diễn thể thao mặt nước tại Công viên Bờ sông Sài Gòn"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-auto block"
+          />
+        </div>
+        <figcaption class="max-w-[1200px] mx-auto mt-3 px-5 sm:px-8 text-center text-xs sm:text-sm font-serif italic text-saigon-muted">
+          Màn trình diễn thể thao mặt nước tại Công viên Bờ sông Sài Gòn. Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+
+      <!-- Paragraphs 4 & 5 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Đối với những di sản công nghiệp và thương mại ven sông như các nhà kho, xưởng đóng tàu cũ tại khu vực Ba Son hay cảng Khánh Hội, có thể áp dụng chiến lược <em class="italic">tái thích ứng công năng</em>. Việc thổi sức sống mới vào lớp vỏ bọc kiến trúc cũ để chuyển đổi chúng thành không gian sáng tạo, bảo tàng đương đại, thư viện cộng đồng, trung tâm thiết kế hay không gian văn hóa – ẩm thực, vừa giúp lưu giữ dấu ấn vật chất của lịch sử công nghiệp cảng thị, vừa tạo ra những điểm đến giàu sức hút đối với giới trẻ và du khách quốc tế.
+        </p>
+        <p>
+          Và cuối cùng, quy hoạch tầm nhìn trăm năm nên được <em class="italic">thể chế hóa bằng ký ức cộng đồng</em>. Ngoài các di tích đã được xếp hạng, thành phố cần luôn tiến hành kiểm kê, phân loại toàn diện để kịp thời lập danh mục bảo vệ các di sản đô thị đặc trưng như nhà phố thương mại biệt thự cũ, cầu cổ, bến đò, những hàng cây cổ thụ trăm tuổi hay cả những tên đường xưa. Trong từng dự án chỉnh trang khu phố hay con hẻm, việc lắng nghe và tham vấn chính những người dân đã gắn bó nhiều thế hệ tại đó là điều không thể thiếu, bởi chính họ là những "bảo tàng sống" thấu hiểu sâu sắc nhất giá trị và nhịp thở của nơi mình đang sống.
+        </p>
+      </div>
+
+      <!-- CỤM 3 ẢNH 1 HÀNG CHẠY NGANG: ĐOÀN VĂN NGHỆ SĨ TÌM HIỂU ĐÌNH THẦN AN KHÁNH (HOÀNG TRIỀU) -->
+      <figure class="w-full mt-14 sm:mt-16 reveal-item">
+        <div class="filmstrip-viewport relative w-full overflow-hidden py-1" role="region" aria-label="Cụm ảnh Đình thần An Khánh chạy ngang">
+          <div class="filmstrip-track">
+            <!-- Nhóm ảnh chính (3 ảnh 1 hàng) -->
+            <div class="flex items-center gap-4 sm:gap-5 pr-4 sm:pr-5">
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_5_2d7e6051_2d7e6051.jpg"
+                  alt="Đoàn văn nghệ sĩ tham quan và nghe giới thiệu trước sân Đình thần An Khánh"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_2_684c6e1e_684c6e1e.JPG"
+                  alt="Đoàn văn nghệ sĩ nghe thuyết minh về hiện vật lưu giữ tại Đình thần An Khánh"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_4_0464daeb_0464daeb.JPG"
+                  alt="Không gian kiến trúc gỗ và gian thờ truyền thống bên trong Đình thần An Khánh"
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+            </div>
+
+            <!-- Nhóm lặp liền mạch để dải ảnh chạy ngang vô tận không giật -->
+            <div class="flex items-center gap-4 sm:gap-5 pr-4 sm:pr-5" aria-hidden="true">
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_5_2d7e6051_2d7e6051.jpg"
+                  alt=""
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_2_684c6e1e_684c6e1e.JPG"
+                  alt=""
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+              <div class="w-[82vw] sm:w-[54vw] lg:w-[44vw] max-w-[660px] shrink-0 overflow-hidden rounded-xl">
+                <img
+                  src="/assets/aistudio/_oa_n_va_n_nghe___si__ti_m_hie__u_ve____i_nh_tha__n_An_Kha_nh_co__nie_n__a_i_khoa_ng_300_na_m_tuo__i._A_nh_HOA_NG_TRIE__U_4_0464daeb_0464daeb.JPG"
+                  alt=""
+                  referrerpolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
+                  class="w-full aspect-[3/2] object-cover block"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <figcaption class="max-w-[1200px] mx-auto mt-3 px-5 sm:px-8 text-center text-xs sm:text-sm font-serif italic text-saigon-muted">
+          Đoàn văn nghệ sĩ tìm hiểu về đình thần An Khánh có niên đại khoảng 300 năm tuổi. Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- Sweeping Transition Divider to Soft Archival Paper -->
+    <div class="w-full overflow-hidden leading-none bg-white" aria-hidden="true">
+      <svg class="w-full h-10 sm:h-14 block" viewBox="0 0 1440 72" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 40C380 8 820 66 1220 26C1330 15 1400 22 1440 30V72H0V40Z" fill="#F8F7F2"/>
+        <path d="M0 40C380 8 820 66 1220 26C1330 15 1400 22 1440 30" stroke="#D62839" stroke-width="2" stroke-opacity="0.5"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- CHƯƠNG III: KIẾN TẠO DI SẢN CỦA TƯƠNG LAI (STIT 3)                    -->
+    <!-- ===================================================================== -->
+    <section id="song-nuoc-nam-bo" class="bg-saigon-paper py-16 sm:py-24">
+      <div class="max-w-[900px] mx-auto px-5 sm:px-8">
+        <!-- Chapter Index + Stit 3 Artwork -->
+        <div class="text-center mb-12 sm:mb-14 reveal-item">
+          <h2 class="sr-only">Kiến tạo "di sản của tương lai" từ không gian sông nước Nam Bộ</h2>
+          <img
+            src="/assets/aistudio/TPHCM-dinh_hinh_sieu_do_thi-stit-3_0acc1b14_0acc1b14.png"
+            alt='Kiến tạo "di sản của tương lai" từ không gian sông nước Nam Bộ'
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="stit-graphic w-full max-w-[660px] mx-auto h-auto block"
+          />
+        </div>
+
+        <!-- Paragraph 1 -->
+        <div class="editorial-prose max-w-[680px] mx-auto reveal-item">
+          <p>
+            Trong hành trình tái định vị hướng nhìn của thành phố, cần chuyển dịch từ tư duy "quay lưng ra sông" với kho bãi, cảng công nghiệp sang "hướng mặt ra sông": tạo ra hệ thống công viên, lối đi bộ, quảng trường và những cây cầu đi bộ bắc qua sông Sài Gòn nối quận 1 cũ với Thủ Thiêm cần được đầu tư như những tác phẩm nghệ thuật công cộng mang tính biểu tượng và giàu tính nhân văn. Khi kiến trúc cảnh quan đạt đến trình độ thẩm mỹ tinh tế, hòa hợp với khí hậu nhiệt đới và mở rộng tối đa tầm nhìn ra mặt nước, chúng sẽ tự nhiên trở thành biểu tượng thị giác của TPHCM trong thế kỷ 21.
+          </p>
+        </div>
+      </div>
+
+      <!-- SLIDER NGANG 3 ẢNH (1200px): KHÔNG GIAN CÔNG CỘNG VEN SÔNG SÀI GÒN (HOÀNG TRIỀU) -->
+      <figure class="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 my-14 sm:my-16 reveal-item">
+        <div class="relative w-full overflow-hidden rounded-xl select-none group" data-carousel="bridge-artists" role="region" aria-roledescription="carousel" aria-label="Không gian công cộng ven sông Sài Gòn và bến buýt sông TPHCM">
+          <!-- Sliding Track -->
+          <div class="flex transition-transform duration-700 ease-out will-change-transform" data-carousel-track>
+            <div class="w-full shrink-0 aspect-[3/2]">
+              <img
+                src="/assets/aistudio/TPHCM_8_2026._A_nh_HOA_NG_TRIE__U_1_c2d3a952_c2d3a952.jpg"
+                alt="Bến buýt sông, cầu đi bộ qua sông Sài Gòn và đường chân trời trung tâm TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover block"
+              />
+            </div>
+            <div class="w-full shrink-0 aspect-[3/2]">
+              <img
+                src="/assets/aistudio/TPHCM_8_2026._A_nh_HOA_NG_TRIE__U_3_8734573e_8734573e.JPG"
+                alt="Buýt sông Sài Gòn và không gian công viên bến Bạch Đằng hướng mặt ra sông"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover block"
+              />
+            </div>
+            <div class="w-full shrink-0 aspect-[3/2]">
+              <img
+                src="/assets/aistudio/Ke_nh_Ta_u_Hu__-_Be__n_Nghe__-_a_nh_Hoa_ng_Trie__u_3_ef4d8512_ef4d8512.JPG"
+                alt="Trục cảnh quan sông nước kết nối khu vực lịch sử với trung tâm TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover block"
+              />
+            </div>
+          </div>
+
+          <!-- Prev / Next Navigation Buttons -->
+          <button
+            type="button"
+            data-carousel-prev
+            aria-label="Ảnh trước"
+            class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-saigon-tealDark/70 hover:bg-saigon-teal text-white backdrop-blur-sm flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button
+            type="button"
+            data-carousel-next
+            aria-label="Ảnh tiếp theo"
+            class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-saigon-tealDark/70 hover:bg-saigon-teal text-white backdrop-blur-sm flex items-center justify-center transition-colors cursor-pointer"
+          >
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <!-- Bottom Bar: Slide Progress Indicators & Counter -->
+          <div class="absolute inset-x-0 bottom-0 px-4 sm:px-6 py-3.5 bg-gradient-to-t from-black/65 via-black/25 to-transparent flex items-center justify-between gap-4 pointer-events-none">
+            <div class="flex items-center gap-2 pointer-events-auto" role="tablist" aria-label="Chọn ảnh trình chiếu">
+              <button type="button" data-carousel-dot="0" aria-label="Xem ảnh 1" aria-selected="true" class="h-1.5 w-8 rounded-full bg-saigon-gold transition-all cursor-pointer"></button>
+              <button type="button" data-carousel-dot="1" aria-label="Xem ảnh 2" aria-selected="false" class="h-1.5 w-4 rounded-full bg-white/55 hover:bg-white/85 transition-all cursor-pointer"></button>
+              <button type="button" data-carousel-dot="2" aria-label="Xem ảnh 3" aria-selected="false" class="h-1.5 w-4 rounded-full bg-white/55 hover:bg-white/85 transition-all cursor-pointer"></button>
+            </div>
+            <span class="text-xs font-medium tracking-wider text-white/90 tabular-nums" data-carousel-counter>01 / 03</span>
+          </div>
+        </div>
+
+        <figcaption class="mt-3 px-2 text-center text-xs sm:text-sm font-serif italic text-saigon-muted">
+          Không gian công cộng ven sông Sài Gòn, bến buýt sông và trục cảnh quan kênh rạch hướng về trung tâm TPHCM. Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+
+      <!-- Paragraph 2 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Quan trọng hơn, không gian ven sông cần được tổ chức thành một <em class="italic">hành lang văn hóa – sáng tạo liên hoàn</em>. Chính những sự kiện nghệ thuật, lễ hội và nhịp giao lưu cộng đồng diễn ra thường xuyên tại đây sẽ từng ngày tích tụ thành những trầm tích văn hóa mới. Đồng thời, trục đi bộ ven sông phải đóng vai trò là xương sống kết nối thông suốt với mạng lưới công viên nội đô, các con hẻm lịch sử và hệ thống kênh rạch như kênh Nhiêu Lộc – Thị Nghè, kênh Tàu Hủ – Bến Nghé, tạo nên một cấu trúc đô thị sinh thái liền mạch.
+        </p>
+      </div>
+
+      <!-- CỤM ẢNH FULL HỆ THỐNG KÊNH RẠCH NỘI ĐÔ (HOÀNG TRIỀU) -->
+      <div class="w-full px-3 sm:px-5 lg:px-6 my-14 sm:my-16 space-y-6 sm:space-y-8 reveal-item">
+        <!-- CỤM 2 ẢNH: KÊNH NHIÊU LỘC - THỊ NGHÈ -->
+        <figure>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ke_nh_Nhie_u_Lo__c_-_Thi__Nghe_._A_nh_HOA_NG_TRIE__U_4_0addee01_0addee01.jpg"
+                alt="Toàn cảnh dòng kênh Nhiêu Lộc - Thị Nghè uốn lượn giữa lòng đô thị TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ke_nh_Nhie_u_Lo__c_-_Thi__Nghe_._A_nh_HOA_NG_TRIE__U_6_a32786cc_a32786cc.JPG"
+                alt="Không gian xanh dọc kênh Nhiêu Lộc - Thị Nghè hướng về khu trung tâm TPHCM"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+          </div>
+          <figcaption class="mt-3 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+            Kênh Nhiêu Lộc - Thị Nghè. Ảnh: HOÀNG TRIỀU
+          </figcaption>
+        </figure>
+
+        <!-- CỤM 2 ẢNH: KÊNH TÀU HỦ - BẾN NGHÉ -->
+        <figure>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ke_nh_Ta_u_Hu__-_Be__n_Nghe__-_a_nh_Hoa_ng_Trie__u_2_fcfdfc67_fcfdfc67.jpg"
+                alt="Toàn cảnh kênh Tàu Hủ - Bến Nghé và trục giao thông ven kênh lúc hoàng hôn"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+            <div class="overflow-hidden rounded-xl">
+              <img
+                src="/assets/aistudio/Ke_nh_Ta_u_Hu__-_Be__n_Nghe__-_a_nh_Hoa_ng_Trie__u_74332cbf_74332cbf.jpg"
+                alt="Không gian trên bến dưới thuyền bên dòng kênh Tàu Hủ - Bến Nghé"
+                referrerpolicy="no-referrer"
+                loading="lazy"
+                decoding="async"
+                class="w-full aspect-[3/2] object-cover block"
+              />
+            </div>
+          </div>
+          <figcaption class="mt-3 text-right text-xs sm:text-sm font-serif italic text-saigon-muted px-1">
+            Kênh Tàu Hủ - Bến Nghé. Ảnh: HOÀNG TRIỀU
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Paragraph 3 -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Để những không gian công cộng ven sông này mang đậm dấu ấn riêng của TPHCM, không bị hòa lẫn với bờ sông của Singapore, Thượng Hải (Trung Quốc) hay Seoul (Hàn Quốc), quy hoạch cảnh quan cần chắt lọc và giữ trọn bốn yếu tố cốt lõi của văn minh sông nước Nam Bộ: Đó là
+        </p>
+      </div>
+
+      <!-- Editorial Visual Synthesis: 4 Connected Arches of Southern River Civilization -->
+      <div class="max-w-[1140px] mx-auto px-6 sm:px-10 my-14 sm:my-16 reveal-item">
+        <!-- Desktop: 4 Continuous Connected Semicircular Arches -->
+        <div class="hidden lg:block relative w-full pt-2 pb-3">
+          <div class="relative w-full min-h-[218px] flex items-end">
+            <!-- 4 Arches SVG (crisp non-scaling stroke, no baseline line) -->
+            <svg
+              class="absolute inset-0 w-full h-full pointer-events-none overflow-visible"
+              viewBox="0 0 1000 180"
+              preserveAspectRatio="none"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path d="M 0 180 A 125 170 0 0 1 250 180" stroke="#0B7478" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+              <path d="M 250 180 A 125 170 0 0 1 500 180" stroke="#8E9B5D" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+              <path d="M 500 180 A 125 170 0 0 1 750 180" stroke="#DFC14B" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+              <path d="M 750 180 A 125 170 0 0 1 1000 180" stroke="#D62839" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+            </svg>
+
+            <!-- 5 Crisp Circular Joint Dots along the Arch Bases -->
+            <span class="absolute left-0 bottom-0 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-saigon-teal pointer-events-none" aria-hidden="true"></span>
+            <span class="absolute left-1/4 bottom-0 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-saigon-olive pointer-events-none" aria-hidden="true"></span>
+            <span class="absolute left-1/2 bottom-0 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-saigon-gold pointer-events-none" aria-hidden="true"></span>
+            <span class="absolute left-3/4 bottom-0 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-saigon-crimson pointer-events-none" aria-hidden="true"></span>
+            <span class="absolute left-full bottom-0 -translate-x-1/2 translate-y-1/2 w-3 h-3 rounded-full bg-saigon-crimson pointer-events-none" aria-hidden="true"></span>
+
+            <!-- 4 Content Columns Centered Inside Each Arch -->
+            <div class="relative z-10 w-full grid grid-cols-4 items-end">
+              <div class="px-7 pt-12 pb-6 text-center flex flex-col items-center justify-end">
+                <span class="block font-serif italic font-bold text-3xl leading-none text-saigon-teal tabular-nums">I</span>
+                <h4 class="mt-2.5 font-serif italic font-semibold text-[0.98rem] leading-snug text-saigon-ink text-balance">
+                  Tư duy "sống cùng nước"
+                </h4>
+              </div>
+
+              <div class="px-7 pt-12 pb-6 text-center flex flex-col items-center justify-end">
+                <span class="block font-serif italic font-bold text-3xl leading-none text-saigon-oliveDark tabular-nums">II</span>
+                <h4 class="mt-2.5 font-serif italic font-semibold text-[0.98rem] leading-snug text-saigon-ink text-balance">
+                  Khôi phục thảm thực vật bản địa
+                </h4>
+              </div>
+
+              <div class="px-6 pt-12 pb-5 text-center flex flex-col items-center justify-end">
+                <span class="block font-serif italic font-bold text-3xl leading-none text-saigon-goldText tabular-nums">III</span>
+                <h4 class="mt-2 font-serif italic font-semibold text-[0.93rem] leading-snug text-saigon-ink text-balance">
+                  Tái hiện văn hóa "trên bến dưới thuyền" trong diện mạo đương đại
+                </h4>
+              </div>
+
+              <div class="px-6 pt-12 pb-5 text-center flex flex-col items-center justify-end">
+                <span class="block font-serif italic font-bold text-3xl leading-none text-saigon-crimson tabular-nums">IV</span>
+                <h4 class="mt-2 font-serif italic font-semibold text-[0.95rem] leading-snug text-saigon-ink text-balance">
+                  Tính "mở" và sự bình dân, hiếu khách, thân thiện
+                </h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile & Tablet: Clean Individual Arches Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-10 lg:hidden">
+          <div class="relative min-h-[168px] flex flex-col items-center justify-end text-center px-8 pt-10 pb-5">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 260 150" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M 0 150 A 130 142 0 0 1 260 150" stroke="#0B7478" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+            </svg>
+            <span class="absolute left-0 bottom-0 -translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-teal" aria-hidden="true"></span>
+            <span class="absolute right-0 bottom-0 translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-teal" aria-hidden="true"></span>
+            <span class="relative z-10 block font-serif italic font-bold text-3xl leading-none text-saigon-teal tabular-nums">I</span>
+            <h4 class="relative z-10 mt-2.5 font-serif italic font-semibold text-base leading-snug text-saigon-ink text-balance">
+              Tư duy "sống cùng nước"
+            </h4>
+          </div>
+
+          <div class="relative min-h-[168px] flex flex-col items-center justify-end text-center px-8 pt-10 pb-5">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 260 150" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M 0 150 A 130 142 0 0 1 260 150" stroke="#8E9B5D" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+            </svg>
+            <span class="absolute left-0 bottom-0 -translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-olive" aria-hidden="true"></span>
+            <span class="absolute right-0 bottom-0 translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-olive" aria-hidden="true"></span>
+            <span class="relative z-10 block font-serif italic font-bold text-3xl leading-none text-saigon-oliveDark tabular-nums">II</span>
+            <h4 class="relative z-10 mt-2.5 font-serif italic font-semibold text-base leading-snug text-saigon-ink text-balance">
+              Khôi phục thảm thực vật bản địa
+            </h4>
+          </div>
+
+          <div class="relative min-h-[168px] flex flex-col items-center justify-end text-center px-7 pt-10 pb-5">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 260 150" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M 0 150 A 130 142 0 0 1 260 150" stroke="#DFC14B" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+            </svg>
+            <span class="absolute left-0 bottom-0 -translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-gold" aria-hidden="true"></span>
+            <span class="absolute right-0 bottom-0 translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-gold" aria-hidden="true"></span>
+            <span class="relative z-10 block font-serif italic font-bold text-3xl leading-none text-saigon-goldText tabular-nums">III</span>
+            <h4 class="relative z-10 mt-2.5 font-serif italic font-semibold text-base leading-snug text-saigon-ink text-balance">
+              Tái hiện văn hóa "trên bến dưới thuyền" trong diện mạo đương đại
+            </h4>
+          </div>
+
+          <div class="relative min-h-[168px] flex flex-col items-center justify-end text-center px-7 pt-10 pb-5">
+            <svg class="absolute inset-0 w-full h-full pointer-events-none overflow-visible" viewBox="0 0 260 150" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M 0 150 A 130 142 0 0 1 260 150" stroke="#D62839" stroke-width="2.2" vector-effect="non-scaling-stroke" stroke-linecap="round"/>
+            </svg>
+            <span class="absolute left-0 bottom-0 -translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-crimson" aria-hidden="true"></span>
+            <span class="absolute right-0 bottom-0 translate-x-1/2 translate-y-1/2 w-2.5 h-2.5 rounded-full bg-saigon-crimson" aria-hidden="true"></span>
+            <span class="relative z-10 block font-serif italic font-bold text-3xl leading-none text-saigon-crimson tabular-nums">IV</span>
+            <h4 class="relative z-10 mt-2.5 font-serif italic font-semibold text-base leading-snug text-saigon-ink text-balance">
+              Tính "mở" và sự bình dân, hiếu khách, thân thiện
+            </h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Closing Paragraph 4 (Exact Original Text) -->
+      <div class="max-w-[680px] mx-auto px-5 sm:px-0 editorial-prose reveal-item">
+        <p>
+          Chính sự dung nạp đa dạng, bao dung và ấm áp tình người ấy sẽ giữ cho không gian ven sông sống mãi trong tâm thức của nhiều thế hệ cư dân thành phố. Khi quá khứ được trân trọng bằng tư duy bảo tồn sống động, hiện tại được kiến tạo bằng tầm nhìn cởi mở và tương lai được nuôi dưỡng từ chính mạch nguồn văn hóa sông nước bản địa, TPHCM sẽ không chỉ trở thành một trung tâm tài chính thịnh vượng trên bản đồ kinh tế thế giới, mà còn là một siêu đô thị đáng sống, giàu chiều sâu ký ức và mang bản sắc không thể trộn lẫn.
+        </p>
+      </div>
+
+      <!-- ẢNH KẾT FULL TRÀN LỀ: TOÀN CẢNH TPHCM BÊN SÔNG SÀI GÒN VỀ ĐÊM (HOÀNG TRIỀU) -->
+      <figure class="w-full mt-14 sm:mt-16 reveal-item">
+        <div class="w-full overflow-hidden">
+          <img
+            src="/assets/aistudio/TPHCM._a_nh_HOA_NG_TRIE__U_22_76ed5b35_76ed5b35.jpg"
+            alt="Toàn cảnh TPHCM rực rỡ bên dòng sông Sài Gòn về đêm cùng chuyến buýt sông"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            class="w-full h-auto block"
+          />
+        </div>
+        <figcaption class="max-w-[1200px] mx-auto mt-3 px-5 sm:px-8 text-center text-xs sm:text-sm font-serif italic text-saigon-muted">
+          Ảnh: HOÀNG TRIỀU
+        </figcaption>
+      </figure>
+    </section>
+  </main>
+
+
+  <!-- Hidden Shared File Input for Seamless Image Testing -->
+  <input id="slot-file-input" type="file" accept="image/*" class="hidden" />
+
+  <!-- ===================================================================== -->
+  <!-- PHOTO MANAGER DRAWER (For testing/replacing the 15 image slots)       -->
+  <!-- ===================================================================== -->
+  <div id="photo-drawer-backdrop" class="fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px] hidden opacity-0 transition-opacity duration-200" aria-hidden="true"></div>
+  <aside
+    id="photo-drawer"
+    class="fixed top-0 right-0 bottom-0 z-50 w-full max-w-md bg-white shadow-2xl border-l border-saigon-teal/15 translate-x-full transition-transform duration-200 flex flex-col"
+    aria-label="Quản lý danh sách khung ảnh bài viết"
+    aria-hidden="true"
+  >
+    <div class="px-6 py-4 border-b border-saigon-teal/12 flex items-center justify-between gap-4 bg-saigon-paper">
+      <div>
+        <h3 class="font-serif font-bold text-lg text-saigon-tealDark">Quản lý 15 khung ảnh</h3>
+        <p class="text-xs text-saigon-muted mt-0.5">Chọn ảnh từ máy để xem thử trực tiếp trên bố cục</p>
+      </div>
+      <button id="close-photo-drawer" type="button" class="w-9 h-9 rounded-lg flex items-center justify-center text-saigon-muted hover:text-saigon-ink hover:bg-black/5 transition-colors cursor-pointer" aria-label="Đóng bảng quản lý ảnh">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div id="photo-drawer-list" class="flex-1 overflow-y-auto divide-y divide-saigon-teal/10 px-6 py-2">
+      <!-- Populated dynamically via Vanilla JS -->
+    </div>
+
+    <div class="px-6 py-4 border-t border-saigon-teal/12 bg-saigon-paper flex items-center justify-between gap-3">
+      <button id="clear-all-photos" type="button" class="px-3.5 py-2 text-xs font-medium text-saigon-crimson hover:bg-saigon-crimson/10 rounded-lg transition-colors cursor-pointer">
+        Xóa tất cả ảnh thử
+      </button>
+      <button id="done-photo-drawer" type="button" class="px-4 py-2 text-xs font-semibold text-white bg-saigon-teal hover:bg-saigon-tealDark rounded-lg transition-colors cursor-pointer">
+        Hoàn tất
+      </button>
+    </div>
+  </aside>
+
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JAVASCRIPT (100% Wrapped in DOMContentLoaded)                 -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // -------------------------------------------------------------------
+      // 0. Automatic ./public/ Fallback when opened directly via file://
+      // -------------------------------------------------------------------
+      const isFileProtocol = window.location.protocol === 'file:';
+      Array.from(document.querySelectorAll('img')).forEach(function (img) {
+        const rawSrc = img.getAttribute('src') || '';
+        if (!rawSrc.startsWith('/assets/')) return;
+        if (isFileProtocol) {
+          img.setAttribute('src', './public' + rawSrc);
+        } else {
+          img.addEventListener('error', function onAssetFallback() {
+            if (img.getAttribute('data-public-fallback') === '1') return;
+            img.setAttribute('data-public-fallback', '1');
+            img.setAttribute('src', './public' + rawSrc);
+          });
+        }
+      });
+
+      const root = document.documentElement;
+      const progressEl = document.getElementById('reading-progress');
+      const navLinks = Array.from(document.querySelectorAll('[data-nav]'));
+      const sections = ['dan-nhap', 'do-thi-di-san', 'bao-ton-dong', 'song-nuoc-nam-bo']
+        .map(function (id) { return document.getElementById(id); })
+        .filter(Boolean);
+
+      // -------------------------------------------------------------------
+      // 1. Reading Progress Bar (Compositor-only scaleX)
+      // -------------------------------------------------------------------
+      let progressTicking = false;
+      function updateReadingProgress() {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+        if (progressEl) {
+          progressEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+        }
+        progressTicking = false;
+      }
+
+      window.addEventListener('scroll', function () {
+        if (!progressTicking) {
+          window.requestAnimationFrame(updateReadingProgress);
+          progressTicking = true;
+        }
+      }, { passive: true });
+      updateReadingProgress();
+
+      // -------------------------------------------------------------------
+      // 2. Active Section Scrollspy
+      // -------------------------------------------------------------------
+      function setActiveNav(id) {
+        navLinks.forEach(function (link) {
+          if (link.getAttribute('data-nav') === id) {
+            link.classList.add('is-active');
+          } else {
+            link.classList.remove('is-active');
+          }
+        });
+      }
+
+      if ('IntersectionObserver' in window && sections.length > 0) {
+        const spyObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              setActiveNav(entry.target.id);
+            }
+          });
+        }, {
+          rootMargin: '-22% 0px -65% 0px',
+          threshold: 0
+        });
+        sections.forEach(function (sec) { spyObserver.observe(sec); });
+      }
+
+      // -------------------------------------------------------------------
+      // 3. Subtle Editorial Scroll Reveal
+      // -------------------------------------------------------------------
+      const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealItems = Array.from(document.querySelectorAll('.reveal-item'));
+      if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+        document.body.classList.add('js-ready');
+        const viewportH = window.innerHeight || 900;
+        revealItems.forEach(function (el) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top > viewportH * 0.92) {
+            el.classList.add('is-hidden-initial');
+          }
+        });
+
+        const revealObserver = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('is-hidden-initial');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          rootMargin: '0px 0px -60px 0px',
+          threshold: 0.05
+        });
+
+        revealItems.forEach(function (el) {
+          if (el.classList.contains('is-hidden-initial')) {
+            revealObserver.observe(el);
+          }
+        });
+      }
+
+      // -------------------------------------------------------------------
+      // 4. Reading Font Size Switcher (Nhỏ / Vừa / Lớn)
+      // -------------------------------------------------------------------
+      const fontMap = {
+        sm: { size: '1.02rem', leading: '1.82' },
+        md: { size: '1.125rem', leading: '1.88' },
+        lg: { size: '1.25rem', leading: '1.92' }
+      };
+      const fontBtns = Array.from(document.querySelectorAll('.font-size-btn'));
+
+      function applyFontSize(key) {
+        const cfg = fontMap[key] || fontMap.md;
+        root.style.setProperty('--prose-size', cfg.size);
+        root.style.setProperty('--prose-leading', cfg.leading);
+        fontBtns.forEach(function (btn) {
+          const isActive = btn.getAttribute('data-font-size') === key;
+          btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+          if (isActive) {
+            btn.classList.add('bg-white', 'text-saigon-teal', 'shadow-sm', 'font-semibold');
+            btn.classList.remove('text-saigon-muted', 'font-medium');
+          } else {
+            btn.classList.remove('bg-white', 'text-saigon-teal', 'shadow-sm', 'font-semibold');
+            btn.classList.add('text-saigon-muted', 'font-medium');
+          }
+        });
+      }
+
+      fontBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyFontSize(btn.getAttribute('data-font-size'));
+        });
+      });
+
+      // -------------------------------------------------------------------
+      // 5. Interactive Photo Slots, Drag-and-Drop, Drawer & Lightbox
+      // -------------------------------------------------------------------
+      const slots = Array.from(document.querySelectorAll('.photo-slot'));
+      const fileInput = document.getElementById('slot-file-input');
+      const loadedCountEl = document.getElementById('loaded-count');
+      const drawer = document.getElementById('photo-drawer');
+      const drawerBackdrop = document.getElementById('photo-drawer-backdrop');
+      const drawerList = document.getElementById('photo-drawer-list');
+      const openDrawerBtn = document.getElementById('open-photo-drawer');
+      const footerDrawerBtn = document.getElementById('footer-photo-drawer');
+      const closeDrawerBtn = document.getElementById('close-photo-drawer');
+      const doneDrawerBtn = document.getElementById('done-photo-drawer');
+      const clearAllBtn = document.getElementById('clear-all-photos');
+
+      const slotState = {};
+      let activeSlotId = null;
+
+      function getSlotElement(id) {
+        return slots.find(function (el) { return el.getAttribute('data-slot-id') === String(id); });
+      }
+
+      function updateLoadedCounter() {
+        const count = Object.keys(slotState).filter(function (k) { return Boolean(slotState[k]); }).length;
+        if (loadedCountEl) {
+          loadedCountEl.textContent = String(count);
+        }
+      }
+
+      function setSlotImage(slotId, url) {
+        const el = getSlotElement(slotId);
+        if (!el) return;
+        const img = el.querySelector('.slot-img');
+        const placeholder = el.querySelector('.slot-placeholder');
+        const actionLabel = el.querySelector('.slot-action-label');
+
+        if (slotState[slotId] && slotState[slotId].startsWith('blob:')) {
+          URL.revokeObjectURL(slotState[slotId]);
+        }
+
+        if (url) {
+          slotState[slotId] = url;
+          img.src = url;
+          img.classList.remove('hidden');
+          if (placeholder) placeholder.classList.add('hidden');
+          if (actionLabel) actionLabel.textContent = 'Xem lớn · Đổi ảnh';
+        } else {
+          delete slotState[slotId];
+          img.removeAttribute('src');
+          img.classList.add('hidden');
+          if (placeholder) placeholder.classList.remove('hidden');
+          if (actionLabel) actionLabel.textContent = 'Chọn ảnh thay thế';
+        }
+
+        updateLoadedCounter();
+        renderDrawerList();
+      }
+
+      function triggerFilePickerForSlot(slotId) {
+        activeSlotId = String(slotId);
+        fileInput.value = '';
+        fileInput.click();
+      }
+
+      function handleFileForSlot(slotId, file) {
+        if (!file || !file.type.startsWith('image/')) return;
+        const objectUrl = URL.createObjectURL(file);
+        setSlotImage(slotId, objectUrl);
+      }
+
+      // Check if any <img> already has a hard-coded src in HTML
+      slots.forEach(function (el) {
+        const slotId = el.getAttribute('data-slot-id');
+        const img = el.querySelector('.slot-img');
+        const existingSrc = img ? (img.getAttribute('src') || '').trim() : '';
+        if (existingSrc) {
+          setSlotImage(slotId, existingSrc);
+        }
+
+        // Click handler: pick image when empty
+        el.addEventListener('click', function () {
+          if (!slotState[slotId]) {
+            triggerFilePickerForSlot(slotId);
+          }
+        });
+
+        // Keyboard accessibility
+        el.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            if (!slotState[slotId]) {
+              triggerFilePickerForSlot(slotId);
+            }
+          }
+        });
+
+        // Drag & drop support directly onto any slot
+        el.addEventListener('dragover', function (e) {
+          e.preventDefault();
+          el.classList.add('drag-over');
+        });
+        el.addEventListener('dragleave', function () {
+          el.classList.remove('drag-over');
+        });
+        el.addEventListener('drop', function (e) {
+          e.preventDefault();
+          el.classList.remove('drag-over');
+          const files = e.dataTransfer && e.dataTransfer.files;
+          if (files && files.length > 0) {
+            handleFileForSlot(slotId, files[0]);
+          }
+        });
+      });
+
+      fileInput.addEventListener('change', function () {
+        if (activeSlotId && fileInput.files && fileInput.files.length > 0) {
+          handleFileForSlot(activeSlotId, fileInput.files[0]);
+        }
+      });
+
+      // -------------------------------------------------------------------
+      // 6. Photo Manager Drawer
+      // -------------------------------------------------------------------
+      function renderDrawerList() {
+        if (!drawerList) return;
+        drawerList.innerHTML = '';
+
+        slots.forEach(function (el) {
+          const id = el.getAttribute('data-slot-id');
+          const title = el.getAttribute('data-slot-title') || ('Khung ảnh ' + id);
+          const hasImg = Boolean(slotState[id]);
+
+          const row = document.createElement('div');
+          row.className = 'py-3.5 flex items-center gap-3.5';
+
+          // Thumbnail preview
+          const thumb = document.createElement('div');
+          thumb.className = 'w-14 h-11 rounded-md overflow-hidden shrink-0 border border-saigon-teal/15 bg-saigon-tealSoft flex items-center justify-center text-xs font-semibold text-saigon-teal tabular-nums';
+          if (hasImg) {
+            const thumbImg = document.createElement('img');
+            thumbImg.src = slotState[id];
+            thumbImg.alt = title;
+            thumbImg.className = 'w-full h-full object-cover';
+            thumb.appendChild(thumbImg);
+          } else {
+            thumb.textContent = String(id).padStart(2, '0');
+          }
+
+          // Text info
+          const info = document.createElement('div');
+          info.className = 'min-w-0 flex-1';
+
+          const heading = document.createElement('button');
+          heading.type = 'button';
+          heading.className = 'text-left text-sm font-medium text-saigon-ink hover:text-saigon-teal truncate block w-full cursor-pointer';
+          heading.textContent = title;
+          heading.addEventListener('click', function () {
+            closeDrawer();
+            el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+
+          const statusText = document.createElement('p');
+          statusText.className = 'text-xs mt-0.5 ' + (hasImg ? 'text-saigon-teal font-medium' : 'text-saigon-muted');
+          statusText.textContent = hasImg ? 'Đã chèn ảnh xem trước' : 'Chưa có ảnh · Nhấn tải lên';
+
+          info.appendChild(heading);
+          info.appendChild(statusText);
+
+          // Actions
+          const actions = document.createElement('div');
+          actions.className = 'flex items-center gap-1.5 shrink-0';
+
+          const uploadBtn = document.createElement('button');
+          uploadBtn.type = 'button';
+          uploadBtn.className = 'px-2.5 py-1.5 text-xs font-semibold rounded-md border border-saigon-teal/25 text-saigon-teal hover:bg-saigon-teal hover:text-white transition-colors whitespace-nowrap cursor-pointer';
+          uploadBtn.textContent = hasImg ? 'Đổi' : 'Chọn ảnh';
+          uploadBtn.addEventListener('click', function () {
+            triggerFilePickerForSlot(id);
+          });
+          actions.appendChild(uploadBtn);
+
+          if (hasImg) {
+            const removeBtn = document.createElement('button');
+            removeBtn.type = 'button';
+            removeBtn.className = 'px-2 py-1.5 text-xs font-medium rounded-md text-saigon-crimson hover:bg-saigon-crimson/10 transition-colors whitespace-nowrap cursor-pointer';
+            removeBtn.textContent = 'Xóa';
+            removeBtn.addEventListener('click', function () {
+              setSlotImage(id, null);
+            });
+            actions.appendChild(removeBtn);
+          }
+
+          row.appendChild(thumb);
+          row.appendChild(info);
+          row.appendChild(actions);
+          drawerList.appendChild(row);
+        });
+      }
+
+      function openDrawer() {
+        renderDrawerList();
+        drawerBackdrop.classList.remove('hidden');
+        requestAnimationFrame(function () {
+          drawerBackdrop.classList.remove('opacity-0');
+          drawer.classList.remove('translate-x-full');
+          drawer.setAttribute('aria-hidden', 'false');
+        });
+      }
+
+      function closeDrawer() {
+        drawerBackdrop.classList.add('opacity-0');
+        drawer.classList.add('translate-x-full');
+        drawer.setAttribute('aria-hidden', 'true');
+        setTimeout(function () {
+          drawerBackdrop.classList.add('hidden');
+        }, 200);
+      }
+
+      if (openDrawerBtn) openDrawerBtn.addEventListener('click', openDrawer);
+      if (footerDrawerBtn) footerDrawerBtn.addEventListener('click', openDrawer);
+      if (closeDrawerBtn) closeDrawerBtn.addEventListener('click', closeDrawer);
+      if (doneDrawerBtn) doneDrawerBtn.addEventListener('click', closeDrawer);
+      if (drawerBackdrop) drawerBackdrop.addEventListener('click', closeDrawer);
+
+      if (clearAllBtn) {
+        clearAllBtn.addEventListener('click', function () {
+          slots.forEach(function (el) {
+            const id = el.getAttribute('data-slot-id');
+            if (slotState[id]) {
+              setSlotImage(id, null);
+            }
+          });
+        });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (drawerBackdrop && !drawerBackdrop.classList.contains('hidden')) closeDrawer();
+        }
+      });
+
+      // -------------------------------------------------------------------
+      // 8. Full-Bleed Horizontal Image Carousels
+      // -------------------------------------------------------------------
+      Array.from(document.querySelectorAll('[data-carousel]')).forEach(function (carousel) {
+        const track = carousel.querySelector('[data-carousel-track]');
+        const slides = track ? Array.from(track.children) : [];
+        const prevBtn = carousel.querySelector('[data-carousel-prev]');
+        const nextBtn = carousel.querySelector('[data-carousel-next]');
+        const dots = Array.from(carousel.querySelectorAll('[data-carousel-dot]'));
+        const counter = carousel.querySelector('[data-carousel-counter]');
+        if (!track || slides.length === 0) return;
+
+        let index = 0;
+        let timer = null;
+        let touchStartX = 0;
+
+        function goTo(nextIndex) {
+          index = (nextIndex + slides.length) % slides.length;
+          track.style.transform = 'translateX(-' + (index * 100) + '%)';
+          dots.forEach(function (dot, i) {
+            const active = i === index;
+            dot.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active) {
+              dot.classList.add('w-8', 'bg-saigon-gold');
+              dot.classList.remove('w-4', 'bg-white/55');
+            } else {
+              dot.classList.remove('w-8', 'bg-saigon-gold');
+              dot.classList.add('w-4', 'bg-white/55');
+            }
+          });
+          if (counter) {
+            counter.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(slides.length).padStart(2, '0');
+          }
+        }
+
+        function startAutoPlay() {
+          if (prefersReducedMotion) return;
+          stopAutoPlay();
+          timer = window.setInterval(function () {
+            goTo(index + 1);
+          }, 4200);
+        }
+
+        function stopAutoPlay() {
+          if (timer) {
+            window.clearInterval(timer);
+            timer = null;
+          }
+        }
+
+        if (prevBtn) {
+          prevBtn.addEventListener('click', function () {
+            goTo(index - 1);
+            startAutoPlay();
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', function () {
+            goTo(index + 1);
+            startAutoPlay();
+          });
+        }
+        dots.forEach(function (dot, i) {
+          dot.addEventListener('click', function () {
+            goTo(i);
+            startAutoPlay();
+          });
+        });
+
+        carousel.addEventListener('mouseenter', stopAutoPlay);
+        carousel.addEventListener('mouseleave', startAutoPlay);
+        carousel.addEventListener('focusin', stopAutoPlay);
+        carousel.addEventListener('focusout', startAutoPlay);
+
+        carousel.addEventListener('touchstart', function (e) {
+          touchStartX = e.changedTouches[0].clientX;
+          stopAutoPlay();
+        }, { passive: true });
+        carousel.addEventListener('touchend', function (e) {
+          const dx = e.changedTouches[0].clientX - touchStartX;
+          if (Math.abs(dx) > 40) {
+            goTo(dx < 0 ? index + 1 : index - 1);
+          }
+          startAutoPlay();
+        }, { passive: true });
+
+        goTo(0);
+        startAutoPlay();
+      });
+
+      // -------------------------------------------------------------------
+      // 9. Extra +5deg Slant for All Italic Typography
+      // -------------------------------------------------------------------
+      function applyExtraItalicSlant(el, force) {
+        if (!el) return;
+        if (!force && el.getAttribute('data-slant-applied') === 'true') return;
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+        const textNodes = [];
+        let node = walker.nextNode();
+        while (node) {
+          if (node.nodeValue && node.nodeValue.trim().length > 0) {
+            const parent = node.parentElement;
+            if (!parent || !parent.classList.contains('italic-extra-word')) {
+              textNodes.push(node);
+            }
+          }
+          node = walker.nextNode();
+        }
+        textNodes.forEach(function (textNode) {
+          const parts = textNode.nodeValue.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          parts.forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) {
+              frag.appendChild(document.createTextNode(part));
+            } else {
+              const span = document.createElement('span');
+              span.className = 'italic-extra-word';
+              span.textContent = part;
+              frag.appendChild(span);
+            }
+          });
+          if (textNode.parentNode) {
+            textNode.parentNode.replaceChild(frag, textNode);
+          }
+        });
+        el.setAttribute('data-slant-applied', 'true');
+      }
+
+      Array.from(document.querySelectorAll('em, .italic')).forEach(function (el) {
+        const parent = el.parentElement;
+        if (parent && parent.closest('em, .italic')) return;
+        applyExtraItalicSlant(el, false);
+      });
+
+      renderDrawerList();
+      updateLoadedCounter();
+    });
+  </script>
+</body>
+</html>
